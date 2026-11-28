@@ -1,4 +1,5 @@
 # Ginzburg–Landau vortex Morse indices, degrees four through eight
+Research record: [Computer-assisted Morse indices of nonmagnetic Ginzburg-Landau vortices of degrees four through eight](https://supermatics.io/research/gl-vortex-indices).
 
 Supplement for *Computer-assisted Morse indices of nonmagnetic Ginzburg–Landau vortices of degrees four through eight*, Davis Rens, SuperMatics Inc. Version 1.0.0, Apache-2.0.
 
