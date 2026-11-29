@@ -83,8 +83,8 @@ AI agents generated substantive proofs, certificates, code, Lean sources and man
 
 ## How to cite
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24326105.svg)](https://doi.org/10.5281/zenodo.24326105)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24326103.svg)](https://doi.org/10.5281/zenodo.24326103)
 
-For citation, see the associated Zenodo record: [Certificates for Computer-assisted Morse indices of nonmagnetic Ginzburg-Landau vortices of degrees four through eight](https://doi.org/10.5281/zenodo.24326105).
+For citation, see the associated Zenodo records: [Computer-assisted Morse indices of nonmagnetic Ginzburg-Landau vortices of degrees four through eight](https://doi.org/10.5281/zenodo.24326103); [Certificates for Computer-assisted Morse indices of nonmagnetic Ginzburg-Landau vortices of degrees four through eight](https://doi.org/10.5281/zenodo.24326105).
 
 See [CITATION.cff](CITATION.cff) for citation metadata.
