@@ -80,3 +80,11 @@ The report is distributed separately. Use `CITATION.cff` to cite the software an
 ## AI use
 
 AI agents generated substantive proofs, certificates, code, Lean sources and manuscript drafts and edits under Davis Rens's direction and review. No AI agent is an author. Agreement among models is not proof.
+
+## How to cite
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24326105.svg)](https://doi.org/10.5281/zenodo.24326105)
+
+For citation, see the associated Zenodo record: [Certificates for Computer-assisted Morse indices of nonmagnetic Ginzburg-Landau vortices of degrees four through eight](https://doi.org/10.5281/zenodo.24326105).
+
+See [CITATION.cff](CITATION.cff) for citation metadata.
