@@ -1,3 +1,7 @@
+Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/gl-vortex-morse-indices; archived copy with full history. Licence unchanged.
+
+Zenodo: <https://doi.org/10.5281/zenodo.24326103>
+
 # Ginzburg–Landau vortex Morse indices, degrees four through eight
 Research record: [Computer-assisted Morse indices of nonmagnetic Ginzburg-Landau vortices of degrees four through eight](https://supermatics.io/research/gl-vortex-indices).
 
