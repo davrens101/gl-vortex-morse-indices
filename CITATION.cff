@@ -5,13 +5,13 @@ title: 'Certificates for Computer-assisted Morse indices of nonmagnetic Ginzburg
 authors:
   - family-names: Rens
     given-names: Davis
-    affiliation: SuperMatics Inc.
+    affiliation: SuperMatics (acquired 2026)
     orcid: 'https://orcid.org/0000-0001-5839-5197'
 version: 1.0.0
 date-released: 2026-11-18
 license: Apache-2.0
-repository-code: 'https://github.com/SuperMatics-Inc/gl-vortex-morse-indices'
-url: 'https://github.com/SuperMatics-Inc/gl-vortex-morse-indices'
+repository-code: 'https://github.com/davrens101/gl-vortex-morse-indices'
+url: 'https://github.com/davrens101/gl-vortex-morse-indices'
 doi: '10.5281/zenodo.24326105'
 keywords:
   - Ginzburg-Landau equation
@@ -25,7 +25,7 @@ preferred-citation:
   authors:
     - family-names: Rens
       given-names: Davis
-      affiliation: SuperMatics Inc.
+      affiliation: SuperMatics (acquired 2026)
       orcid: 'https://orcid.org/0000-0001-5839-5197'
   year: 2026
   doi: '10.5281/zenodo.24326103'
