@@ -1,8 +1,11 @@
-Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
-
-Zenodo: <https://doi.org/10.5281/zenodo.24326103>
-
 # Ginzburg–Landau vortex Morse indices, degrees four through eight
+
+Replay certificates for the Morse indices of Ginzburg–Landau vortices of degrees four through eight.
+
+**Preprint, sole author: Davis Rens.** Lean covers the finite core only.
+
+Quick check (see dependencies below): `uv run --python 3.13 --no-project --with-requirements requirements.txt python -B replay_all.py`.
+
 Research record: [Computer-assisted Morse indices of nonmagnetic Ginzburg-Landau vortices of degrees four through eight](https://doi.org/10.5281/zenodo.24326103).
 
 Supplement for *Computer-assisted Morse indices of nonmagnetic Ginzburg–Landau vortices of degrees four through eight*, Davis Rens, SuperMatics (acquired 2026) Version 1.0.0, Apache-2.0.
@@ -92,3 +95,5 @@ AI agents generated substantive proofs, certificates, code, Lean sources and man
 For citation, see the associated Zenodo records: [Computer-assisted Morse indices of nonmagnetic Ginzburg-Landau vortices of degrees four through eight](https://doi.org/10.5281/zenodo.24326103); [Certificates for Computer-assisted Morse indices of nonmagnetic Ginzburg-Landau vortices of degrees four through eight](https://doi.org/10.5281/zenodo.24326105).
 
 See [CITATION.cff](CITATION.cff) for citation metadata.
+
+AI agents drafted code, proofs and manuscripts under my review; disclosed in each paper.
